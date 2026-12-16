@@ -1,0 +1,9 @@
+Origin: KoochOS
+Label: KoochOS
+Suite: stable
+Codename: kooch
+Architectures: amd64 all
+Date: Wed, 16 Dec 2026 20:59:17 +0000
+SHA256:
+ cd08d629ca0e9effd192aefdba52b25a97da73c294ba8d6372abf741cd243378 1213 Packages
+ 593e6e3ee945d443520a427d1c936146d5b990cd094adddacaf724dcf6f2c915 820 Packages.gz
