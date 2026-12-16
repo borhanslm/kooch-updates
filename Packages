@@ -1,21 +1,4 @@
 Package: kooch-desktop
-Version: 0.8.20261216.1559
-Architecture: all
-Maintainer: KoochOS
-Installed-Size: 4484
-Depends: python3, python3-pyqt6, python3-gi, plasma-desktop, pciutils, mokutil, fwupd, libglib2.0-bin
-Filename: ./kooch-desktop_0.8.20261216.1559.deb
-Size: 1126552
-MD5sum: 6ebc5b9d303c59fdd2a7d8882d6cc209
-SHA1: 6e82969dccfc374f5302d7f92d47e412f446ff17
-SHA256: de47cf0daf1e35ff86f07126059e0b6c79ece6e5bc1e33d337282f174033104c
-Section: metapackages
-Priority: optional
-Description: KoochOS itself: the desktop, its programs and its Persian words
- Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
-Kooch-News: [{"version":"0.8","fa":["به‌روزرسانی کوچ: قابلیت تازه، درایور، امنیت و برنامه‌ها در یک صفحه","پنجره‌ی اینترنت: می‌گوید مشکل از کجاست","ظاهر کوچ: روز و شب، و چهار چیدمان میزکار","اجرای برنامه‌های ویندوز"],"en":["Kooch Update: new features, drivers, security and programs on one page","Internet window: says where the trouble is","Kooch Look: day and night, and four arrangements of the desktop","Windows programs"]}]
-
-Package: kooch-desktop
 Version: 0.8.20261216.1618
 Architecture: all
 Maintainer: KoochOS
@@ -48,4 +31,21 @@ Priority: optional
 Description: KoochOS itself: the desktop, its programs and its Persian words
  Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
 Kooch-News: [{"version":"0.8","fa":["نوار پایین بعد از قطع ناگهانی برق خودش درست می‌شود","تشخیص مشکل اینترنت خیلی سریع‌تر شد","به‌روزرسانی کوچ: قابلیت تازه، درایور، امنیت و برنامه‌ها در یک صفحه","پنجره‌ی اینترنت: می‌گوید مشکل از کجاست","ظاهر کوچ: روز و شب، و چهار چیدمان میزکار","اجرای برنامه‌های ویندوز"],"en":["The panel mends itself after a sudden power cut","Finding out what is wrong with the internet is much faster","Kooch Update: new features, drivers, security and programs on one page","Internet window: says where the trouble is","Kooch Look: day and night, and four arrangements of the desktop","Windows programs"]}]
+
+Package: kooch-desktop
+Version: 0.8.20261216.1719
+Architecture: all
+Maintainer: KoochOS
+Installed-Size: 4500
+Depends: python3, python3-pyqt6, python3-gi, plasma-desktop, pciutils, mokutil, fwupd, libglib2.0-bin
+Filename: ./kooch-desktop_0.8.20261216.1719.deb
+Size: 1127228
+MD5sum: 9bf1635c44c2df6bcd5134719c0f69e2
+SHA1: d900dd44c416eefb0dd1657635109a84dc3ad93b
+SHA256: 89d198d309ee3154bdceb1899eb8c90532910d16ac3ef9417a93588997aa7a08
+Section: metapackages
+Priority: optional
+Description: KoochOS itself: the desktop, its programs and its Persian words
+ Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
+Kooch-News: [{"version":"0.8","fa":["تاریخ آخرین به‌روزرسانی به تقویم شمسی","نوار پایین بعد از قطع ناگهانی برق خودش درست می‌شود","تشخیص مشکل اینترنت خیلی سریع‌تر شد","به‌روزرسانی کوچ: قابلیت تازه، درایور، امنیت و برنامه‌ها در یک صفحه","پنجره‌ی اینترنت: می‌گوید مشکل از کجاست","ظاهر کوچ: روز و شب، و چهار چیدمان میزکار","اجرای برنامه‌های ویندوز"],"en":["The date of the last update in the Persian calendar","The panel mends itself after a sudden power cut","Finding out what is wrong with the internet is much faster","Kooch Update: new features, drivers, security and programs on one page","Internet window: says where the trouble is","Kooch Look: day and night, and four arrangements of the desktop","Windows programs"]}]
 
