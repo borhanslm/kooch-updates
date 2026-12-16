@@ -15,3 +15,20 @@ Description: KoochOS itself: the desktop, its programs and its Persian words
  Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
 Kooch-News: [{"version":"0.8","fa":["به‌روزرسانی کوچ: قابلیت تازه، درایور، امنیت و برنامه‌ها در یک صفحه","پنجره‌ی اینترنت: می‌گوید مشکل از کجاست","ظاهر کوچ: روز و شب، و چهار چیدمان میزکار","اجرای برنامه‌های ویندوز"],"en":["Kooch Update: new features, drivers, security and programs on one page","Internet window: says where the trouble is","Kooch Look: day and night, and four arrangements of the desktop","Windows programs"]}]
 
+Package: kooch-desktop
+Version: 0.8.20261216.1618
+Architecture: all
+Maintainer: KoochOS
+Installed-Size: 4484
+Depends: python3, python3-pyqt6, python3-gi, plasma-desktop, pciutils, mokutil, fwupd, libglib2.0-bin
+Filename: ./kooch-desktop_0.8.20261216.1618.deb
+Size: 1126900
+MD5sum: 873dd7724cf6ea6d19de5ad91c5148d3
+SHA1: 3df169f200849f7f57edb697eb40afe87258285f
+SHA256: 5fffc18bd3bf105e4ade98f74c914bdddb4c2ae4645afc4464397f8e611679e7
+Section: metapackages
+Priority: optional
+Description: KoochOS itself: the desktop, its programs and its Persian words
+ Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
+Kooch-News: [{"version":"0.8","fa":["تشخیص مشکل اینترنت خیلی سریع‌تر شد","به‌روزرسانی کوچ: قابلیت تازه، درایور، امنیت و برنامه‌ها در یک صفحه","پنجره‌ی اینترنت: می‌گوید مشکل از کجاست","ظاهر کوچ: روز و شب، و چهار چیدمان میزکار","اجرای برنامه‌های ویندوز"],"en":["Finding out what is wrong with the internet is much faster","Kooch Update: new features, drivers, security and programs on one page","Internet window: says where the trouble is","Kooch Look: day and night, and four arrangements of the desktop","Windows programs"]}]
+
