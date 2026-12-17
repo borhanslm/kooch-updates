@@ -1,21 +1,4 @@
 Package: kooch-desktop
-Version: 0.8.20261216.1719
-Architecture: all
-Maintainer: KoochOS
-Installed-Size: 4500
-Depends: python3, python3-pyqt6, python3-gi, plasma-desktop, pciutils, mokutil, fwupd, libglib2.0-bin
-Filename: ./kooch-desktop_0.8.20261216.1719.deb
-Size: 1127228
-MD5sum: 9bf1635c44c2df6bcd5134719c0f69e2
-SHA1: d900dd44c416eefb0dd1657635109a84dc3ad93b
-SHA256: 89d198d309ee3154bdceb1899eb8c90532910d16ac3ef9417a93588997aa7a08
-Section: metapackages
-Priority: optional
-Description: KoochOS itself: the desktop, its programs and its Persian words
- Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
-Kooch-News: [{"version":"0.8","fa":["تاریخ آخرین به‌روزرسانی به تقویم شمسی","نوار پایین بعد از قطع ناگهانی برق خودش درست می‌شود","تشخیص مشکل اینترنت خیلی سریع‌تر شد","به‌روزرسانی کوچ: قابلیت تازه، درایور، امنیت و برنامه‌ها در یک صفحه","پنجره‌ی اینترنت: می‌گوید مشکل از کجاست","ظاهر کوچ: روز و شب، و چهار چیدمان میزکار","اجرای برنامه‌های ویندوز"],"en":["The date of the last update in the Persian calendar","The panel mends itself after a sudden power cut","Finding out what is wrong with the internet is much faster","Kooch Update: new features, drivers, security and programs on one page","Internet window: says where the trouble is","Kooch Look: day and night, and four arrangements of the desktop","Windows programs"]}]
-
-Package: kooch-desktop
 Version: 0.8.20261217.0132
 Architecture: all
 Maintainer: KoochOS
@@ -48,4 +31,21 @@ Priority: optional
 Description: KoochOS itself: the desktop, its programs and its Persian words
  Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
 Kooch-News: [{"version":"0.8","fa":["بعد از زدن رمز دیگر صفحه‌ی سیاه نمی‌آید؛ صفحه‌ی شروع کوچ نشان داده می‌شود","Alt+Shift با Alt سمت راست هم از فارسی برمی‌گردد","برنامه‌های «فایل‌ها»، عکس‌ها، ویدئو، موسیقی، ترمینال، PDF‌خوان و بقیه فارسی‌تر شدند","نام دیسک‌ها در «فایل‌ها» فارسی شد و بخش‌های مخفی ویندوز دیگر دیده نمی‌شوند","صفحه‌ی قفل تازه با ساعت بزرگ و تصویر شفاف","پنجره‌ی «زبان»: فارسی یا انگلیسی برای همه‌جای کامپیوتر با یک کلیک","پنجره‌ی «ماوس و تاچ‌پد»: سرعت، دست چپ، کشیدن صفحه، اندازه‌ی نشانگر","بیش از ۶٬۰۰۰ جمله‌ی تازه به فارسی: سینی سیستم، اتصال به گوشی، گاوصندوق، صدا، دسترس‌پذیری، چاپگر و همه‌ی صفحه‌های تنظیمات","برنامه‌ها سریع‌تر باز می‌شوند","دکمه‌ی آزمایش صدا درست شد","آیکون‌های نوار پایین را می‌شود به هر جا کشید","تاریخ آخرین به‌روزرسانی به تقویم شمسی","نوار پایین بعد از قطع ناگهانی برق خودش درست می‌شود","تشخیص مشکل اینترنت خیلی سریع‌تر شد","به‌روزرسانی کوچ: قابلیت تازه، درایور، امنیت و برنامه‌ها در یک صفحه","پنجره‌ی اینترنت: می‌گوید مشکل از کجاست","ظاهر کوچ: روز و شب، و چهار چیدمان میزکار","اجرای برنامه‌های ویندوز"],"en":["No black screen after the password: Kooch's own start screen shows","Alt+Shift with the right Alt key also leaves the Persian keyboard","Files, Photos, Video, Music, Terminal, PDF reader and others speak more Persian","Disk names in Files are in Persian, and hidden Windows parts are no longer shown","A new lock screen with a large clock and a sharp picture","Language window: Persian or English for the whole computer in one click","Mouse and Touchpad window: speed, left hand, scrolling, pointer size","More than 6,000 more sentences in Persian: tray, phone, vault, sound, accessibility, printers and every Settings page","Programs open faster","The sound test button works","Icons of the bottom bar can be dragged to any place","The date of the last update in the Persian calendar","The panel mends itself after a sudden power cut","Finding out what is wrong with the internet is much faster","Kooch Update: new features, drivers, security and programs on one page","Internet window: says where the trouble is","Kooch Look: day and night, and four arrangements of the desktop","Windows programs"]}]
+
+Package: kooch-desktop
+Version: 0.8.20261217.1040
+Architecture: all
+Maintainer: KoochOS
+Installed-Size: 5708
+Depends: python3, python3-pyqt6, python3-gi, plasma-desktop, pciutils, mokutil, fwupd, libglib2.0-bin, libcanberra-pulse, libpipewire-0.3-common, plymouth, plymouth-themes
+Filename: ./kooch-desktop_0.8.20261217.1040.deb
+Size: 1353376
+MD5sum: 2a675c27bddb38a37a87d768c454c861
+SHA1: 69151fd51afa6e6e84af51734ff4760e313bd467
+SHA256: 673680e4363be78be854bbf8f987893d79293fbcfdf05f48997ae79c9ed88402
+Section: metapackages
+Priority: optional
+Description: KoochOS itself: the desktop, its programs and its Persian words
+ Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
+Kooch-News: [{"version":"0.8","fa":["یک دکمه‌ی «خاموش» در منو، مثل ویندوز: خواب، راه‌اندازی دوباره، خاموش کردن، قفل و خروج؛ و حالا همه کار می‌کنند","صفحه‌ی شروع تازه: از روشن شدن تا صفحه‌ی ورود، به جای صفحه‌ی سیاه، نشان سازنده‌ی لپ‌تاپ با دایره‌ی چرخان","وی‌پی‌ان (فیلترشکن) در دسترس همه: پنجره‌ی ساده با کلید روشن و خاموش، افزودن از فایل ‎.ovpn یا ‎.conf","در تنظیمات: صفحه‌ی «زبان کوچ» برای فارسی یا انگلیسی، و صفحه‌ی «وی‌پی‌ان»","«یادداشت» و «مدیریت پارتیشن» فارسی شدند (نزدیک ۲٬۰۰۰ جمله‌ی تازه)","عددها در جمله‌ها درست شدند: مثلاً «۵ کار در صف» به جای «یک کار در صف»","بعد از زدن رمز دیگر صفحه‌ی سیاه نمی‌آید؛ صفحه‌ی شروع کوچ نشان داده می‌شود","Alt+Shift با Alt سمت راست هم از فارسی برمی‌گردد","برنامه‌های «فایل‌ها»، عکس‌ها، ویدئو، موسیقی، ترمینال، PDF‌خوان و بقیه فارسی‌تر شدند","نام دیسک‌ها در «فایل‌ها» فارسی شد و بخش‌های مخفی ویندوز دیگر دیده نمی‌شوند","صفحه‌ی قفل تازه با ساعت بزرگ و تصویر شفاف","پنجره‌ی «زبان»: فارسی یا انگلیسی برای همه‌جای کامپیوتر با یک کلیک","پنجره‌ی «ماوس و تاچ‌پد»: سرعت، دست چپ، کشیدن صفحه، اندازه‌ی نشانگر","بیش از ۶٬۰۰۰ جمله‌ی تازه به فارسی: سینی سیستم، اتصال به گوشی، گاوصندوق، صدا، دسترس‌پذیری، چاپگر و همه‌ی صفحه‌های تنظیمات","برنامه‌ها سریع‌تر باز می‌شوند","دکمه‌ی آزمایش صدا درست شد","آیکون‌های نوار پایین را می‌شود به هر جا کشید","تاریخ آخرین به‌روزرسانی به تقویم شمسی","نوار پایین بعد از قطع ناگهانی برق خودش درست می‌شود","تشخیص مشکل اینترنت خیلی سریع‌تر شد","به‌روزرسانی کوچ: قابلیت تازه، درایور، امنیت و برنامه‌ها در یک صفحه","پنجره‌ی اینترنت: می‌گوید مشکل از کجاست","ظاهر کوچ: روز و شب، و چهار چیدمان میزکار","اجرای برنامه‌های ویندوز"],"en":["One Power button in the menu, like Windows: sleep, restart, shut down, lock and log out; and all of them work now","A new start screen: from switching on to the log-in page, the maker's logo with a spinner instead of a black screen","VPN for everyone: a simple window with an on/off switch, add from an .ovpn or .conf file","In Settings: a Kooch Language page for Persian or English, and a VPN page","The text editor and the partition manager speak Persian (about 2,000 new sentences)","Numbers in sentences are right: “5 pending operations”, not “one pending operation”","No black screen after the password: Kooch's own start screen shows","Alt+Shift with the right Alt key also leaves the Persian keyboard","Files, Photos, Video, Music, Terminal, PDF reader and others speak more Persian","Disk names in Files are in Persian, and hidden Windows parts are no longer shown","A new lock screen with a large clock and a sharp picture","Language window: Persian or English for the whole computer in one click","Mouse and Touchpad window: speed, left hand, scrolling, pointer size","More than 6,000 more sentences in Persian: tray, phone, vault, sound, accessibility, printers and every Settings page","Programs open faster","The sound test button works","Icons of the bottom bar can be dragged to any place","The date of the last update in the Persian calendar","The panel mends itself after a sudden power cut","Finding out what is wrong with the internet is much faster","Kooch Update: new features, drivers, security and programs on one page","Internet window: says where the trouble is","Kooch Look: day and night, and four arrangements of the desktop","Windows programs"]}]
 
