@@ -3,7 +3,7 @@ Label: KoochOS
 Suite: stable
 Codename: kooch
 Architectures: amd64 all
-Date: Mon, 21 Dec 2026 14:47:08 +0000
+Date: Mon, 21 Dec 2026 15:19:02 +0000
 SHA256:
- 7410c6e6fbc4b56c0fe48d5a8605bad5a13d67600615cf3cafbfe33dc232e08f 61284 Packages
- 1c682691f731e6abe849b89470379193e3db956c703a4adeb8345f74b31cae5d 7222 Packages.gz
+ 606483218706fe4aab4fd15491e092305f7ec60051a9a81ba253e5456cd865dd 63659 Packages
+ ec9bca9c1be11f97dae3025d5dc640c8595a1dace461b69a7054c8083ed7c11a 7511 Packages.gz

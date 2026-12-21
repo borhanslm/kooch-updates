@@ -168,6 +168,23 @@ Description: KoochOS itself: the desktop, its programs and its Persian words
  Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
 Kooch-News: [{"version":"0.9.7","fa":["بازگردانی وضوح و مقیاس پس از تکرار تصویر و ابزار اصلاح تصویر نمایشگر","کنترل پنل، اتصالات شبکه و آیکون‌های کوچ","کاهش انتظار هنگام بوت و باز شدن تنظیمات"],"en":["Restore mode and scale after mirroring and preview display repairs","Control Panel, Network Connections and Kooch icons","Reduce boot and settings startup delays"]},{"version":"0.9.6","fa":["بررسی فایل‌های بوت و سلامت نقطهٔ برگشت پیش از بازیابی، جلوگیری از اجرای هم‌زمان و توضیح خطاها","توقف تغییر بسته‌ها هنگام شکست ساخت نقطهٔ برگشت در نصب‌های پشتیبانی‌شده و بررسی وضعیت Secure Boot پیش از نصب درایور"],"en":["Validate restore records and boot files, prevent concurrent operations and explain recovery errors","Stop package changes if configured snapshots fail and check Secure Boot status before driver installation"]},{"version":"0.9.5","fa":["خوش‌آمدگویی در اولین ورود و شش راهنمای تازه در «نشانم بده»","جست‌وجوی چندواژه‌ای و نام‌های فارسی بیشتر در فروشگاه، تشخیص بهتر فایل‌های ویندوز و نمایش جایگزین‌ها"],"en":["A first-login welcome and six new Show Me guides","Multi-word store search, more Persian app names, improved Windows file checks and alternatives"]}]
 
+Package: kooch-desktop
+Version: 0.9.20261221.1018+patch8
+Architecture: amd64
+Maintainer: KoochOS
+Installed-Size: 6168
+Depends: numlockx, kscreen, libkscreen-bin, plasma-nm, libkf6kcmutils-bin, systemsettings, python3, python3-pyqt6, python3-gi, plasma-desktop, pciutils, mokutil, fwupd, libglib2.0-bin, libcanberra-pulse, libpipewire-0.3-common, plymouth, plymouth-themes, kooch-sing-box
+Filename: ./kooch-desktop_0.9.20261221.1018+patch8.deb
+Size: 1395944
+MD5sum: bbdaf451b0c76393fa366529ea5ec2b0
+SHA1: 38e2008f6b282e05bcebcc1b1503a2d094654ff6
+SHA256: 47b3f0bfef4a02ac9422273778f582420b68bb5d741b0a6f7be3d76b1627e032
+Section: metapackages
+Priority: optional
+Description: KoochOS itself: the desktop, its programs and its Persian words
+ Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
+Kooch-News: [{"version":"0.9.8","fa":["سنجش زمان باز شدن فایل‌ها و ترمینال با فرمان kooch-launch-test","بررسی نوع بوت، پارتیشن EFI و نشانه‌های BitLocker در «بررسی سخت‌افزار» بدون تغییر دیسک"],"en":["Measure Files and Terminal startup with kooch-launch-test","Read-only checks for boot mode, EFI partitions and BitLocker indicators in Hardware check"]},{"version":"0.9.7","fa":["بازگردانی وضوح و مقیاس پس از تکرار تصویر و ابزار اصلاح تصویر نمایشگر","کنترل پنل، اتصالات شبکه و آیکون‌های کوچ","کاهش انتظار هنگام بوت و باز شدن تنظیمات"],"en":["Restore mode and scale after mirroring and preview display repairs","Control Panel, Network Connections and Kooch icons","Reduce boot and settings startup delays"]},{"version":"0.9.6","fa":["بررسی فایل‌های بوت و سلامت نقطهٔ برگشت پیش از بازیابی، جلوگیری از اجرای هم‌زمان و توضیح خطاها","توقف تغییر بسته‌ها هنگام شکست ساخت نقطهٔ برگشت در نصب‌های پشتیبانی‌شده و بررسی وضعیت Secure Boot پیش از نصب درایور"],"en":["Validate restore records and boot files, prevent concurrent operations and explain recovery errors","Stop package changes if configured snapshots fail and check Secure Boot status before driver installation"]}]
+
 Package: kooch-sing-box
 Version: 1.14.9-1
 Architecture: amd64
