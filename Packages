@@ -134,6 +134,23 @@ Description: KoochOS itself: the desktop, its programs and its Persian words
  Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
 Kooch-News: [{"version":"0.9.3","fa":["انتقال فایل‌های دستیار ویندوز به یک پوشهٔ تازه با بررسی صحت هر فایل"],"en":["Import files from Kooch Assistant into a new folder and verify each checksum."]},{"version":"0.9.2","fa":["نوار کار روی هر نمایشگر در حالت گسترش میزکار","قفل اعداد در آغاز نشست و صفحهٔ ورود روشن است. با کلید Num Lock می‌توانید آن را خاموش کنید."],"en":["Taskbars on every extended display","Num Lock starts on at sign-in and at desktop startup. Press Num Lock to turn it off."]},{"version":"0.9.1","fa":["نمایشگر دوم (HDMI) در منو، اعلان اتصال و دکمهٔ تشخیص در بررسی سخت‌افزار","بررسی فایل‌های راه‌اندازی پیش از برگشت، گزارش ساده‌تر سخت‌افزار و اصلاح به‌روزرسانی، فروشگاه و وی‌پی‌ان"],"en":["External display settings in the menu, connection notifications and a Detect button in Hardware check","Boot checks before restore, smaller hardware reports, and fixes for updates, the store and VPN."]}]
 
+Package: kooch-desktop
+Version: 0.9.20261221.0305+patch4
+Architecture: amd64
+Maintainer: KoochOS
+Installed-Size: 5972
+Depends: numlockx, kscreen, python3, python3-pyqt6, python3-gi, plasma-desktop, pciutils, mokutil, fwupd, libglib2.0-bin, libcanberra-pulse, libpipewire-0.3-common, plymouth, plymouth-themes, kooch-sing-box
+Filename: ./kooch-desktop_0.9.20261221.0305+patch4.deb
+Size: 1380844
+MD5sum: 7c5724a6446f9737e882e16a3cdcc8ae
+SHA1: d39fedee1552c8d3b89cf4a1959ef379ec2c153d
+SHA256: 8ef16fd98ba63773a50d5c6037527b84722703b60f05afd013d4923f3a8739fc
+Section: metapackages
+Priority: optional
+Description: KoochOS itself: the desktop, its programs and its Persian words
+ Menu, calendar, store, guide, go-back button, internet window and the look of KoochOS.
+Kooch-News: [{"version":"0.9.4","fa":["بررسی دقیق‌تر گرافیک، وای‌فای و بلوتوث و بررسی دوباره پس از خواب","نمایش حافظهٔ در دسترس، وضعیت حافظهٔ فشرده، سلامت و مصرف باتری و بهبود آزمون صدا و میکروفون"],"en":["Improved graphics, Wi-Fi and Bluetooth checks and a fresh scan after the sleep test","Available memory, zram, battery health and power draw, improved speaker and microphone tests"]},{"version":"0.9.3","fa":["انتقال فایل‌های دستیار ویندوز به یک پوشهٔ تازه با بررسی صحت هر فایل"],"en":["Import files from Kooch Assistant into a new folder and verify each checksum."]},{"version":"0.9.2","fa":["نوار کار روی هر نمایشگر در حالت گسترش میزکار","قفل اعداد در آغاز نشست و صفحهٔ ورود روشن است. با کلید Num Lock می‌توانید آن را خاموش کنید."],"en":["Taskbars on every extended display","Num Lock starts on at sign-in and at desktop startup. Press Num Lock to turn it off."]}]
+
 Package: kooch-sing-box
 Version: 1.14.9-1
 Architecture: amd64
